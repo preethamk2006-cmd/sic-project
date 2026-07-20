@@ -1,0 +1,1 @@
+This directory stores static assets for the AI Interior Designer app.
